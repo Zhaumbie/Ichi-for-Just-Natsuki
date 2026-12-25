@@ -18,6 +18,11 @@ A fan-made card game submod for [Just Natsuki](https://github.com/Just-Natsuki-T
 
 ## What is this?
 
+
+<p align="center">
+  <img src="media/JN-Ichi-v1.7-1.png"  alt="Header image of Natsuki in a cute little Santa-themed dress in the snow at an overlook, grinning for the camera" width="100%">
+</p>
+
 **Ichi** adds a new card game to Just Natsuki, complete with:
 
 - full playable matches against Natsuki
@@ -29,6 +34,8 @@ A fan-made card game submod for [Just Natsuki](https://github.com/Just-Natsuki-T
 - custom UI and card assets built to fit the mod
 - standard affinity gain through completing a game, win or lose (up to daily max)
 - ...And much more! See the each release's changelog for more details.
+
+## Whats's new in Ichi?
 
 ### ...But why did you build this?
 
@@ -57,32 +64,18 @@ ___
 ## Installation
 
 1. Just to beat that dead horse, **back up your persistent data first.** [Here's how to back up your JN persistent file.](https://github.com/Just-Natsuki-Team/NatsukiModDev/wiki/04:-FAQ#can-i-back-up-my-save-data--how-do-i-find-my-persistent)
-
 2. Download the latest test build from **Releases**.
-
-3. Copy `script-ichi.rpy` into your `game/` folder.
-
-4. Copy the included Ichi asset folders into the matching `game/mod_assets/...` locations.
-
+3. Copy Ichi.rpy into your `game/submods/` folder.
+4. Copy the included Ichi asset folders into `game/mod_assets/game`.
 5. Launch **Just Natsuki**.
-
 6. Meet the unlock criteria and watch the one-time introduction.
-
 7. Ask Natsuki to play Ichi through the **Games** topic.
-
 8. Enjoy!
 
 ---
 
 ## Upcoming Features (Maybe)
-After 60 hours minimum on coding, designing, testing, and writing this, the core game is here and complete and if I stopped right here it's completely rock-solid and feature-complete. Plus, my other submods need my love and so does my main DDLC story mod, so these are more notes for me than teasers for you. 
-
-However, I never know to leave well enough alone, so I *am* napkin-scribbling some future concepts, such as...
-
-- Potential additional gameplay modes (including new gameplay cards)
-- Bluffs and catch penalties so Natsuki can pull a fast one on you, and vice versa
-- Even more banter and affinity-tier content (because 800+ new lines of dialogue wasn't enough?)
-- Integration with my other upcoming submods
+At this point, just dialogue and content. I've done everything and more that I set out to do with this little side project.
 
 ---
 
@@ -104,4 +97,8 @@ Basically... if it breaks, bring me your receipts.
 - **Team Salvato** for Doki Doki Literature Club
 - The **Just Natsuki Team** for their hard work on this mod
 - Dmitry Fomin over at Wikimedia Commons [for the cards and the super generous license](https://commons.wikimedia.org/wiki/File:UNO_cards_deck.svg#)
-- And my super helpful beta testers: yes.exe, Humanbean
+- Merle Robbins, barber and legendary inventor of UNO. (RIP: September 12, 1911 – January 14, 1984.)
+- My super helpful beta testers: Riels, Humanbean, Zombie_B
+- Lisko, the talented designer behind the two new custom decks!
+- Toffeez_x for inspiring the original submod header design that I use for mine
+- Everyone who has sent me screenshots of Natsuki terrorising them and/or thanked me for building this
