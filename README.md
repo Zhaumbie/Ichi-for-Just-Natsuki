@@ -3,7 +3,7 @@
 A fan-made card game submod for [Just Natsuki](https://github.com/Just-Natsuki-Team/NatsukiModDev), built in Ren'Py 6.99 and inspired by UNO.
 
 <p align="center">
-  <img src="media/jn-ichi-preview1.gif" alt="Ichi gameplay preview 1" width="100%">
+  <img src="media/JN-Ichi-v1.7-1.png"  alt="Header image of Natsuki in a cute little Santa-themed dress in the snow at an overlook, grinning for the camera" width="100%">
 </p>
 
 > [!WARNING]
@@ -18,9 +18,8 @@ A fan-made card game submod for [Just Natsuki](https://github.com/Just-Natsuki-T
 
 ## What is this?
 
-
 <p align="center">
-  <img src="media/JN-Ichi-v1.7-1.png"  alt="Header image of Natsuki in a cute little Santa-themed dress in the snow at an overlook, grinning for the camera" width="100%">
+  <img src="media/jn-ichi-preview1.gif" alt="Ichi gameplay preview 1" width="100%">
 </p>
 
 **Ichi** adds a new card game to Just Natsuki, complete with:
